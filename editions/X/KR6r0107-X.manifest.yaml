@@ -1,0 +1,110 @@
+canonical_identifier: bkk:krp/KR6r0107/X/v1
+canonical_location: https://kanripo.org/bkk/KR6r0107/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 定應大師布袋和尚傳
+  identifiers:
+    krp: KR6r0107
+    cbeta: X86n1597
+    cbeta_old_id: X86n1597
+    authorityid: CA0000341
+    json_key: X1597
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X86/X86n1597.xml
+    old_id: X86n1597
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0107_000-X.yaml, hash: 'sha256:6ef26c667e97b9fc59cc17faeb40398fc491d10548462e192084e15018b074d2'}
+  - {seq: 1, filename: KR6r0107_001-X.yaml, hash: 'sha256:8859aeb5b73c84f43d1f7c23a30e37c2794ced38454ae5317ccd993ce42103f6'}
+  - {seq: 2, filename: KR6r0107_002-X.yaml, hash: 'sha256:353fdc0657cb6a3b46c3db2127e5ad42c3515de5223bca7113047bc0baff90c2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0107_000-X.markers.yaml, hash: 'sha256:e16c3c323fbd5dede33233bb70d4707c032351b79626cd80f03e673cf1356865'}
+  - {seq: 1, role: markers, filename: assets/KR6r0107_001-X.markers.yaml, hash: 'sha256:33a0a6bc29215391a4c893aa18859d7a7372154920952c8e1c6a6aa956d10e23'}
+  - {seq: 2, role: markers, filename: assets/KR6r0107_002-X.markers.yaml, hash: 'sha256:43c9a55433ccc35e8fc4439afc4c7c48ad2225fc448525ec93e833fa26a21f85'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0107_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1597-1-a 題
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0107_X_000-mulu-2
+    span:
+    - front
+    - 160
+    - 160
+  label: No. 1597-1-b 布袋老僧小序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0107_X_000-mulu-3
+    span:
+    - front
+    - 336
+    - 336
+  label: No. 1597-1-c 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0107_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 6859
+  label: 明州定應大師布袋和尚傳
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0107_X_001-mulu-1
+    span:
+    - body
+    - 2407
+    - 2407
+  label: No. 1597-1-d 布袋和尚後序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0107_X_001-mulu-2
+    span:
+    - body
+    - 6142
+    - 6142
+  label: No. 1597-1-e
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0107_X_001-mulu-3
+    span:
+    - body
+    - 6315
+    - 6315
+  label: No. 1597-1-f 重刻彌勒傳略記
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0107_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 684
+  label: 布袋和尚傳
+  type: juan
+  level: 1
+hash: sha256:1feed27369b67a9255aaa8999837a35bbbe59c93901945fce4fbac8047755ef9
