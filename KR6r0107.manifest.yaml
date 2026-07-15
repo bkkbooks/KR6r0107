@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0107/v1
 canonical_location: https://kanripo.org/bkk/KR6r0107/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 定應大師布袋和尚傳
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0107_000.yaml, hash: 'sha256:6ef26c667e97b9fc59cc17faeb40398fc491d10548462e192084e15018b074d2'}
-  - {seq: 1, filename: KR6r0107_001.yaml, hash: 'sha256:8859aeb5b73c84f43d1f7c23a30e37c2794ced38454ae5317ccd993ce42103f6'}
-  - {seq: 2, filename: KR6r0107_002.yaml, hash: 'sha256:353fdc0657cb6a3b46c3db2127e5ad42c3515de5223bca7113047bc0baff90c2'}
+  - {seq: 0, filename: KR6r0107_000.yaml, hash: 'sha256:0915f472663d3ffbb2d18b580f5ad3f00f52b63367d050eeee2cf8e29ee7b714'}
+  - {seq: 1, filename: KR6r0107_001.yaml, hash: 'sha256:ec9c9a6d84ad95de888f99e44654b7f23380f6989ac080cd9e47ecf5b1f18e89'}
+  - {seq: 2, filename: KR6r0107_002.yaml, hash: 'sha256:0ef5309c493fe94f4809e6970d2fd26c1478c713b23bc745431272a81f84febe'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0107_000.markers.yaml, hash: 'sha256:0bf0908a3498983400b59b32965a108a6dd726cd044c9e85989fe32de2523ce1'}
-  - {seq: 1, role: markers, filename: assets/KR6r0107_001.markers.yaml, hash: 'sha256:86d6f167ca5556af24c51c6d63566982611ef87fccb8a2f9b88ebc6358439588'}
-  - {seq: 2, role: markers, filename: assets/KR6r0107_002.markers.yaml, hash: 'sha256:06bd5971b8e80a18d9ddec1d0db7eaf1f2b18df01f9370c1a63598ab31e995f7'}
+  - {seq: 0, role: markers, filename: assets/KR6r0107_000.markers.yaml, hash: 'sha256:5fa08bcd116b0a264f91aee8eef3ab0ec94f642c9188d7e4f422eef412816935'}
+  - {seq: 1, role: markers, filename: assets/KR6r0107_001.markers.yaml, hash: 'sha256:f285a0b2bddff5f03596e7d36a0984d00d9a68b5f3d0c00ea8d7da46f7de751d'}
+  - {seq: 2, role: markers, filename: assets/KR6r0107_002.markers.yaml, hash: 'sha256:55e538708173db25f7eab22e4cbcdbc1c1e0a050b283d188bd78c4bad6d40d8f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -109,4 +109,7 @@ table_of_contents:
   label: 布袋和尚傳
   type: juan
   level: 1
-hash: sha256:9b0b2bca478bb078a42cec28f473c5447d208ca1cb638c58fd2ad3ebf291911d
+hash: sha256:b18127fa6ed1778f58063d4cdc0ce725976ae251bd879d045ac25ea88e430b0b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
