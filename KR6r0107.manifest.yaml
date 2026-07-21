@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0107_000.yaml, hash: 'sha256:0915f472663d3ffbb2d18b580f5ad3f00f52b63367d050eeee2cf8e29ee7b714'}
+  - {seq: 0, filename: KR6r0107_000.yaml, hash: 'sha256:513c66e6378ea28bae07b3cfd1a25547d16a295c7d575fa31eb6e2a678c7df9e'}
   - {seq: 1, filename: KR6r0107_001.yaml, hash: 'sha256:ec9c9a6d84ad95de888f99e44654b7f23380f6989ac080cd9e47ecf5b1f18e89'}
   - {seq: 2, filename: KR6r0107_002.yaml, hash: 'sha256:0ef5309c493fe94f4809e6970d2fd26c1478c713b23bc745431272a81f84febe'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0107_000.markers.yaml, hash: 'sha256:5fa08bcd116b0a264f91aee8eef3ab0ec94f642c9188d7e4f422eef412816935'}
+  - {seq: 0, role: markers, filename: assets/KR6r0107_000.markers.yaml, hash: 'sha256:a54173be0a34ed0d8cfeede19fe11e9a876a70e3f1253171d3d3ada49e982914'}
   - {seq: 1, role: markers, filename: assets/KR6r0107_001.markers.yaml, hash: 'sha256:f285a0b2bddff5f03596e7d36a0984d00d9a68b5f3d0c00ea8d7da46f7de751d'}
   - {seq: 2, role: markers, filename: assets/KR6r0107_002.markers.yaml, hash: 'sha256:55e538708173db25f7eab22e4cbcdbc1c1e0a050b283d188bd78c4bad6d40d8f'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0107_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1597-1-a 題
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0107_X_000-mulu-2
     span:
-    - front
+    - body
     - 160
     - 160
   label: No. 1597-1-b 布袋老僧小序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0107_X_000-mulu-3
     span:
-    - front
+    - body
     - 336
     - 336
   label: No. 1597-1-c 序
@@ -109,7 +109,7 @@ table_of_contents:
   label: 布袋和尚傳
   type: juan
   level: 1
-hash: sha256:b18127fa6ed1778f58063d4cdc0ce725976ae251bd879d045ac25ea88e430b0b
+hash: sha256:31904b988375398c6f009ae2e2a7538c3a1307e3c903ac9d33a3b6f738e13943
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

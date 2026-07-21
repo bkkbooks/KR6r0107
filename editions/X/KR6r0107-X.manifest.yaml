@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0107_000-X.yaml, hash: 'sha256:6ef26c667e97b9fc59cc17faeb40398fc491d10548462e192084e15018b074d2'}
+  - {seq: 0, filename: KR6r0107_000-X.yaml, hash: 'sha256:f5c7ddd18a450a165d4ab2a0551dd14df3f1120455a6a6a7238954c32c39c381'}
   - {seq: 1, filename: KR6r0107_001-X.yaml, hash: 'sha256:8859aeb5b73c84f43d1f7c23a30e37c2794ced38454ae5317ccd993ce42103f6'}
   - {seq: 2, filename: KR6r0107_002-X.yaml, hash: 'sha256:353fdc0657cb6a3b46c3db2127e5ad42c3515de5223bca7113047bc0baff90c2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0107_000-X.markers.yaml, hash: 'sha256:e16c3c323fbd5dede33233bb70d4707c032351b79626cd80f03e673cf1356865'}
+  - {seq: 0, role: markers, filename: assets/KR6r0107_000-X.markers.yaml, hash: 'sha256:514a1b1faa6ab956785c7f44fe527901e799e0d0e61549aebcfeb1160f406005'}
   - {seq: 1, role: markers, filename: assets/KR6r0107_001-X.markers.yaml, hash: 'sha256:33a0a6bc29215391a4c893aa18859d7a7372154920952c8e1c6a6aa956d10e23'}
   - {seq: 2, role: markers, filename: assets/KR6r0107_002-X.markers.yaml, hash: 'sha256:43c9a55433ccc35e8fc4439afc4c7c48ad2225fc448525ec93e833fa26a21f85'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0107_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1597-1-a 題
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0107_X_000-mulu-2
     span:
-    - front
+    - body
     - 160
     - 160
   label: No. 1597-1-b 布袋老僧小序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0107_X_000-mulu-3
     span:
-    - front
+    - body
     - 336
     - 336
   label: No. 1597-1-c 序
@@ -107,4 +107,4 @@ table_of_contents:
   label: 布袋和尚傳
   type: juan
   level: 1
-hash: sha256:1feed27369b67a9255aaa8999837a35bbbe59c93901945fce4fbac8047755ef9
+hash: sha256:6d4610b1d7a90ace49cf53393bfc012799f78282ea2a6c78809f88ecaa77ae29
